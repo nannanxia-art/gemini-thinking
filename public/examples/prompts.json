@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Analyze Infographics",
+    "prompt": "Crop out all the animals, and use them as icons in a matplotlib plot showing the lifespan of those animals. Sort by lifespan.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/animals.jpg"
+  },
+  {
+    "title": "Image overlay",
+    "prompt": "Analyze where the mug, glass, and bowl will go? Annotate them on the image with boxes and arrows and save the image.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/spatial2_min.jpeg"
+  },
+  {
+    "title": "Zoom and count",
+    "prompt": "How many gears are there? Zoom in to see.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/spatial3_orig_min.jpeg"
+  },
+  {
+    "title": "Zoom and inspect",
+    "prompt": "What is the number on the gauge? Zoom in if needed.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/gauge.jpeg"
+  },
+  {
+    "title": "Detailed image understanding",
+    "prompt": "what is the number on the ESMT chip? zoom and rotate crop if needed.",
+    "image": "/http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/chip.jpeg"
+  },
+  {
+    "title": "Sorting",
+    "prompt": "Annotate on the image with arrows of different colors, which object should go into which bin.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/trash.jpeg"
+  },
+  {
+    "title": "Plotting",
+    "prompt": "Make a bar chart of per-category performance, normalize prior SOTA as 1.0 for each task, then take average per-category. Plot using matplotlib with nice style.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/gemini.jpeg"
+  },
+  {
+    "title": "Counterfactual",
+    "prompt": "how many fingers are there? Annotate on the image to help reasoning.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/ai-generated-hand.png"
+  },
+  {
+    "title": "Counterfactual",
+    "prompt": "Is A or B darker?",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/vi.png"
+  },
+  {
+    "title": "Bbox",
+    "prompt": "Find components on it and plot bounding boxes on the image with proper text labels.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/chip.png"
+  },
+  {
+    "title": "Counterfactual",
+    "prompt": "Annotate on this image until you identify issues with this image.",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/ruler.jpg"
+  },
+   {
+    "title": "Point and label",
+    "prompt": "Point to at least 50 items in the image in the format of {\"point\": [y,x], label: \"\"} and label them in the image with large dot and text",
+    "image": "http://gstatic.com/aistudio/starter-apps/gemini_visual_thinking/gauge.jpeg"
+  }
+]
